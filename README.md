@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Philip Kiema
+## 👋 Hi, I'm Philip Kiema
 
 ### Full-Stack Developer | AI, Cyber Securty & FinTech Enthusiast | CEO Inveniq Labs
 
